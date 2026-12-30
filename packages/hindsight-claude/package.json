@@ -10,7 +10,7 @@
 	},
 	"dependencies": {
 		"hindsight-plugin": "*",
-		"@vectorize-io/hindsight-client": "^0.10.0"
+		"@vectorize-io/hindsight-client": "^1.0.0"
 	},
 	"license": "MIT"
 }
